@@ -63,8 +63,8 @@
 
             <!-- Botones -->
             <HorizontalStackLayout Spacing="12">
-                <Button x:Name="CerrarSesionButton" Text="Cerrar sesión" Clicked="CerrarSesionButton_Clicked"/>
-                <Button x:Name="AbrirLoginButton" Text="Abrir Login" Clicked="AbrirLoginButton_Clicked"/>
+                <Button x:Name="CerrarSesionButton" Text="Cerrar sesión" Clicked="CerrarSesionButton_Clicked" Style="{StaticResource BotonVerde}"/>
+                <Button x:Name="AbrirLoginButton" Text="Abrir Login" Clicked="AbrirLoginButton_Clicked" Style="{StaticResource BotonAzul}"/>
             </HorizontalStackLayout>
 
         </VerticalStackLayout>

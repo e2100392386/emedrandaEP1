@@ -88,12 +88,12 @@
                 <Entry Grid.Row="2" Grid.Column="1" x:Name="MontoEntry" Keyboard="Numeric" IsReadOnly="True" IsEnabled="False"/>
 
 
-                <Button Grid.Row="3" Grid.Column="0" x:Name="CalcularButton" Text="Calcular Pago mensual" Clicked="CalcularButton_Clicked"/>
+                <Button Grid.Row="3" Grid.Column="0" x:Name="CalcularButton" Text="Calcular Pago mensual" Clicked="CalcularButton_Clicked" Style="{StaticResource BotonVerde}"/>
                 <Entry  Grid.Row="3" Grid.Column="1" x:Name="CuotaEntry" Placeholder="Cuota mensual"
                         IsReadOnly="True" IsEnabled="False"/>
             </Grid>
 
-            <Button x:Name="ResumenButton" Text="Ver resumen" Clicked="ResumenButton_Clicked" IsEnabled="False"/>
+            <Button x:Name="ResumenButton" Text="Ver resumen" Clicked="ResumenButton_Clicked" IsEnabled="False" Style="{StaticResource BotonAzul}"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
